@@ -1,0 +1,26 @@
+﻿ASET YANG DIGUNAKAN - THE LAB NIGHTMARE
+Brian Frisco Simanjuntak (11241019) - Informatika ITK
+Dibuat: 17-12-2026 00:13  |  Scene: Assets/Scenes/menu.unity, Assets/Scenes/game.unity
+
+Isi folder ini = salinan semua file yang dipakai game (dirujuk objek di Hierarchy scene,
+atau dimuat script lewat Resources.Load). Struktur di dalam tiap kategori = lokasi asli di folder Assets.
+Daftar lengkap per file (dan scene yang memakainya): DAFTAR_ASET.csv (buka dengan Excel).
+Sumber/kredit tiap aset: menu KREDIT di game (Assets/UI/Menu/Kredit.txt).
+
+01_Scene                               2 file     14.7 MB
+02_Model_3D                           77 file    163.2 MB
+03_Prefab                              2 file      3.4 MB
+04_Material                          285 file      1.1 MB
+05_Tekstur_Gambar                    154 file    240.9 MB
+06_Video                              34 file    122.8 MB
+07_Audio                              12 file      6.0 MB
+08_Animasi                             3 file      0.0 MB
+09_Efek_Shader_PostProcess             3 file      0.0 MB
+10_Font_UI                             5 file      2.5 MB
+11_Script                             59 file      0.2 MB
+13_Data_Scene_NavMesh_Cahaya           2 file      0.6 MB
+14_Lain_Lain                           1 file      0.0 MB
+TOTAL                                639 file    555.6 MB
+
+Paket Unity yang dipakai (tidak disalin, bawaan Unity Package Manager): 50 file
+Catatan: file .meta tidak ikut disalin. Folder ini untuk dilihat/diperiksa, bukan untuk diimpor ulang ke Unity.

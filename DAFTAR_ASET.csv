@@ -1,0 +1,690 @@
+﻿Kategori;Nama File;Lokasi di Project;Ukuran (KB);Dipakai di
+02_Model_3D;SkelMesh_Bodyguard_03.fbx;Assets/BodyGuards/Meshes/SkelMesh_Bodyguard_03.fbx;600.3;game
+05_Tekstur_Gambar;Boduguard_03_D.tga;Assets/BodyGuards/Textures/Boduguard_03_D.tga;12288.0;game
+05_Tekstur_Gambar;chrome_BHO9fWqMop.png;Assets/dinding/chrome_BHO9fWqMop.png;49.7;game
+05_Tekstur_Gambar;chrome_L2MGbd1zZS.png;Assets/dinding/chrome_L2MGbd1zZS.png;130.2;game
+04_Material;chrome_BHO9fWqMop.mat;Assets/dinding/Materials/chrome_BHO9fWqMop.mat;3.9;game
+04_Material;chrome_L2MGbd1zZS.mat;Assets/dinding/Materials/chrome_L2MGbd1zZS.mat;3.9;game
+04_Material;white-concrete-wall-textures.mat;Assets/dinding/Materials/white-concrete-wall-textures.mat;3.9;game
+05_Tekstur_Gambar;white-concrete-wall-textures.jpg;Assets/dinding/white-concrete-wall-textures.jpg;5406.3;game
+08_Animasi;Door.controller;Assets/Door.controller;2.0;game
+08_Animasi;dooropen.anim;Assets/dooropen.anim;1.3;game
+07_Audio;Door_Close.wav;Assets/Free Wood Door Pack/Audio/Door_Close.wav;189.6;game
+07_Audio;Door_Open.wav;Assets/Free Wood Door Pack/Audio/Door_Open.wav;86.2;game
+02_Model_3D;Wood_Door.FBX;Assets/Free Wood Door Pack/Mesh/Wood_Door.FBX;33.4;game
+02_Model_3D;GedITK.obj;Assets/geditk/GedITK.obj;5990.0;game
+04_Material;AC_Outdoor.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/AC_Outdoor.mat;3.8;game
+04_Material;AC_Putih.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/AC_Putih.mat;3.8;game
+04_Material;ACP_Abu.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/ACP_Abu.mat;3.9;game
+04_Material;ACP_Tosca.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/ACP_Tosca.mat;3.9;game
+04_Material;Air.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Air.mat;3.9;game
+04_Material;Aluminium.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Aluminium.mat;3.8;game
+04_Material;APAR_Merah.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/APAR_Merah.mat;3.8;game
+04_Material;Aspal.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Aspal.mat;4.0;game
+04_Material;Atap_Metal.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Atap_Metal.mat;3.8;game
+04_Material;Atribut_Satpam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Atribut_Satpam.mat;3.9;game
+04_Material;Batang.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Batang.mat;3.8;game
+04_Material;Bawah_Mobil.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Bawah_Mobil.mat;3.8;game
+04_Material;Besi_Abu.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Besi_Abu.mat;3.8;game
+04_Material;Besi_Bangku.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Besi_Bangku.mat;3.8;game
+04_Material;Besi_Hitam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Besi_Hitam.mat;3.8;game
+04_Material;Beton.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Beton.mat;3.8;game
+04_Material;Bibir.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Bibir.mat;3.8;game
+04_Material;Cat_Loker.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Cat_Loker.mat;4.0;game
+04_Material;Cat_Marka.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Cat_Marka.mat;3.9;game
+04_Material;Cat_Mobil_AbuGelap.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Cat_Mobil_AbuGelap.mat;3.8;game
+04_Material;Cat_Mobil_Biru.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Cat_Mobil_Biru.mat;3.8;game
+04_Material;Cat_Mobil_Hitam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Cat_Mobil_Hitam.mat;3.8;game
+04_Material;Cat_Mobil_Merah.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Cat_Mobil_Merah.mat;3.8;game
+04_Material;Cat_Mobil_Putih.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Cat_Mobil_Putih.mat;3.8;game
+04_Material;Cat_Mobil_Silver.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Cat_Mobil_Silver.mat;3.8;game
+04_Material;Cat_Motor_Biru.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Cat_Motor_Biru.mat;3.8;game
+04_Material;Cat_Motor_Hitam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Cat_Motor_Hitam.mat;3.8;game
+04_Material;Cat_Motor_Merah.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Cat_Motor_Merah.mat;3.8;game
+04_Material;Cat_Motor_Putih.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Cat_Motor_Putih.mat;3.8;game
+04_Material;Celana_Coklat.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Celana_Coklat.mat;3.9;game
+04_Material;Cermin.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Cermin.mat;3.8;game
+04_Material;Daun.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Daun.mat;3.9;game
+04_Material;Dinding_Luar.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Dinding_Luar.mat;3.8;game
+04_Material;Dinding_Putih.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Dinding_Putih.mat;3.8;game
+04_Material;Ember_Biru.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Ember_Biru.mat;3.8;game
+04_Material;Exit_Hijau.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Exit_Hijau.mat;4.0;game
+04_Material;Frame_Putih.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Frame_Putih.mat;3.8;game
+04_Material;Galon_Biru.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Galon_Biru.mat;3.9;game
+04_Material;Garpu.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Garpu.mat;3.8;game
+04_Material;Granit_Hitam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Granit_Hitam.mat;3.8;game
+04_Material;Granit_Tangga.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Granit_Tangga.mat;3.8;game
+04_Material;Gril.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Gril.mat;3.9;game
+04_Material;Huruf_Gelap.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Huruf_Gelap.mat;3.8;game
+04_Material;Instrumen.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Instrumen.mat;3.8;game
+04_Material;Interior_Gelap.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Interior_Gelap.mat;3.8;game
+04_Material;Jok.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Jok.mat;3.8;game
+04_Material;Kaca.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kaca.mat;3.9;game
+04_Material;Kaca_Gelap.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kaca_Gelap.mat;3.9;game
+04_Material;Kaca_Mobil.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kaca_Mobil.mat;3.9;game
+04_Material;Kaca_Visor.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kaca_Visor.mat;3.9;game
+04_Material;Kaliper.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kaliper.mat;3.8;game
+04_Material;Kanstin.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kanstin.mat;4.0;game
+04_Material;Karet_Hitam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Karet_Hitam.mat;3.8;game
+04_Material;Kayu_Bangku.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kayu_Bangku.mat;3.9;game
+04_Material;Kayu_Meja.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kayu_Meja.mat;3.8;game
+04_Material;Kayu_Pintu.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kayu_Pintu.mat;3.9;game
+04_Material;Kertas_Putih.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kertas_Putih.mat;3.9;game
+04_Material;Knalpot.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Knalpot.mat;3.8;game
+04_Material;Krom.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Krom.mat;3.8;game
+04_Material;Kulit_Satpam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kulit_Satpam.mat;3.8;game
+04_Material;Kuningan.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kuningan.mat;3.8;game
+04_Material;Kursi_Biru.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kursi_Biru.mat;3.8;game
+04_Material;Kursi_Lipat.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kursi_Lipat.mat;3.8;game
+04_Material;Kursi_Merah.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Kursi_Merah.mat;3.8;game
+04_Material;Lampu.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Lampu.mat;3.8;game
+04_Material;Lampu_Belakang.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Lampu_Belakang.mat;3.8;game
+04_Material;Lampu_Depan.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Lampu_Depan.mat;3.8;game
+04_Material;Lantai_Atrium.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Lantai_Atrium.mat;3.9;game
+04_Material;Lantai_Keramik.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Lantai_Keramik.mat;3.9;game
+04_Material;Lantai_WC.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Lantai_WC.mat;3.9;game
+04_Material;Layar_CCTV_Nyala.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Layar_CCTV_Nyala.mat;4.0;game
+04_Material;Layar_Proyektor.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Layar_Proyektor.mat;3.8;game
+04_Material;Lensa_Senter.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Lensa_Senter.mat;3.8;game
+04_Material;Loker_Dalam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Loker_Dalam.mat;3.8;game
+04_Material;Marmer_WC.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Marmer_WC.mat;3.9;game
+04_Material;Mata_Gelap.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Mata_Gelap.mat;3.8;game
+04_Material;Mata_Putih.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Mata_Putih.mat;3.8;game
+04_Material;Median_Cat.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Median_Cat.mat;3.9;game
+04_Material;Meja_Lipat.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Meja_Lipat.mat;3.8;game
+04_Material;Mesin.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Mesin.mat;3.8;game
+04_Material;Mozaik.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Mozaik.mat;3.9;game
+13_Data_Scene_NavMesh_Cahaya;NavMesh_GedungEF_game.asset;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/NavMesh_GedungEF_game.asset;464.5;game
+04_Material;Noda_Oli.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Noda_Oli.mat;4.0;game
+04_Material;Panah_Belok.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Panah_Belok.mat;4.0;game
+04_Material;Panah_Lurus.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Panah_Lurus.mat;4.0;game
+04_Material;Papan_Hijau.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Papan_Hijau.mat;3.8;game
+04_Material;Papan_Nama.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Papan_Nama.mat;3.9;game
+04_Material;Papan_Parkir.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Papan_Parkir.mat;3.9;game
+04_Material;Papan_PosSatpam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Papan_PosSatpam.mat;3.9;game
+04_Material;Papan_Toilet.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Papan_Toilet.mat;3.9;game
+04_Material;Papan_Tulis.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Papan_Tulis.mat;3.8;game
+04_Material;Partisi_WC.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Partisi_WC.mat;3.8;game
+04_Material;Paving.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Paving.mat;4.0;game
+04_Material;Penahan_Roda.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Penahan_Roda.mat;3.9;game
+04_Material;Pistol_Hitam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Pistol_Hitam.mat;3.8;game
+04_Material;Pistol_Pegangan.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Pistol_Pegangan.mat;3.8;game
+04_Material;Plafon.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Plafon.mat;3.8;game
+04_Material;Plastik_Hitam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Plastik_Hitam.mat;3.8;game
+04_Material;Plat_Mobil.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Plat_Mobil.mat;3.9;game
+04_Material;Plat_Motor.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Plat_Motor.mat;3.9;game
+04_Material;Plester_Pos.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Plester_Pos.mat;4.0;game
+04_Material;Plint_Hitam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Plint_Hitam.mat;3.8;game
+04_Material;Polikarbonat.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Polikarbonat.mat;3.9;game
+04_Material;Porselen.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Porselen.mat;3.8;game
+04_Material;Rambut_Hitam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Rambut_Hitam.mat;3.8;game
+04_Material;Rangka.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Rangka.mat;3.8;game
+04_Material;Rangka_Baja.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Rangka_Baja.mat;3.8;game
+04_Material;Rantai.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Rantai.mat;3.8;game
+04_Material;Rem_Cakram.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Rem_Cakram.mat;3.8;game
+04_Material;Rumput.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Rumput.mat;3.9;game
+04_Material;Sabuk_Hitam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Sabuk_Hitam.mat;3.8;game
+04_Material;Saklar_Putih.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Saklar_Putih.mat;3.8;game
+04_Material;Sampah_Kuning.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Sampah_Kuning.mat;3.8;game
+04_Material;Sein.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Sein.mat;3.8;game
+04_Material;Senter_Badan.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Senter_Badan.mat;3.8;game
+04_Material;Sepatu_PDL.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Sepatu_PDL.mat;3.8;game
+04_Material;Seragam_Krem.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Seragam_Krem.mat;3.9;game
+04_Material;Slide_E.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Slide_E.mat;4.0;game
+04_Material;Slide_F.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Slide_F.mat;4.0;game
+04_Material;Stainless.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Stainless.mat;3.8;game
+04_Material;Tanda_APAR.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Tanda_APAR.mat;3.9;game
+04_Material;Topi_Satpam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Topi_Satpam.mat;3.8;game
+04_Material;Tosca_Frame.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Tosca_Frame.mat;3.8;game
+04_Material;Tosca_Gedung.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Tosca_Gedung.mat;3.9;game
+04_Material;Trim_Hitam.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Trim_Hitam.mat;3.8;game
+04_Material;Velg.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Velg.mat;3.8;game
+04_Material;Velg_Gelap.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Velg_Gelap.mat;3.8;game
+04_Material;Velg_Motor.mat;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Generated/Velg_Motor.mat;3.8;game
+05_Tekstur_Gambar;acp_abu.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/acp_abu.png;167.0;game
+05_Tekstur_Gambar;acp_tosca.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/acp_tosca.png;166.5;game
+05_Tekstur_Gambar;aspal.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/aspal.png;1605.6;game
+05_Tekstur_Gambar;aspal_normal.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/aspal_normal.png;2055.1;game
+05_Tekstur_Gambar;atribut_satpam.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/atribut_satpam.png;240.6;game
+02_Model_3D;BangkuPanjang.obj;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/BangkuPanjang.obj;34.3;game
+05_Tekstur_Gambar;beton.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/beton.png;254.9;game
+05_Tekstur_Gambar;beton_cat.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/beton_cat.png;220.6;game
+05_Tekstur_Gambar;beton_normal.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/beton_normal.png;502.6;game
+05_Tekstur_Gambar;cat_loker.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/cat_loker.png;322.3;game
+05_Tekstur_Gambar;cat_loker_normal.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/cat_loker_normal.png;451.0;game
+05_Tekstur_Gambar;cat_marka.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/cat_marka.png;247.7;game
+05_Tekstur_Gambar;celana_coklat.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/celana_coklat.png;263.6;game
+05_Tekstur_Gambar;daun.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/daun.png;426.1;game
+05_Tekstur_Gambar;exit.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/exit.png;1.9;game
+02_Model_3D;GedungEF_ITK.obj;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/GedungEF_ITK.obj;11800.8;game
+05_Tekstur_Gambar;gril.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/gril.png;4.5;game
+05_Tekstur_Gambar;kayu_bangku.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/kayu_bangku.png;172.8;game
+05_Tekstur_Gambar;kayu_pintu.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/kayu_pintu.png;73.9;game
+05_Tekstur_Gambar;lantai_atrium.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/lantai_atrium.png;560.9;game
+05_Tekstur_Gambar;lantai_keramik.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/lantai_keramik.png;38.4;game
+05_Tekstur_Gambar;lantai_wc.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/lantai_wc.png;51.0;game
+05_Tekstur_Gambar;layar_cctv.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/layar_cctv.png;338.0;game
+02_Model_3D;Loker.obj;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/Loker.obj;36.2;game
+05_Tekstur_Gambar;marmer_wc.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/marmer_wc.png;263.2;game
+02_Model_3D;Mobil_Hatchback.obj;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/Mobil_Hatchback.obj;506.0;game
+02_Model_3D;Mobil_MPV.obj;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/Mobil_MPV.obj;504.8;game
+02_Model_3D;Motor_Sport.obj;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/Motor_Sport.obj;404.3;game
+05_Tekstur_Gambar;mozaik.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/mozaik.png;1.4;game
+05_Tekstur_Gambar;noda_oli.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/noda_oli.png;15.7;game
+05_Tekstur_Gambar;panah_belok.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/panah_belok.png;32.5;game
+05_Tekstur_Gambar;panah_lurus.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/panah_lurus.png;30.2;game
+05_Tekstur_Gambar;papan_nama.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/papan_nama.png;88.7;game
+05_Tekstur_Gambar;papan_parkir.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/papan_parkir.png;4.1;game
+05_Tekstur_Gambar;papan_pos.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/papan_pos.png;26.5;game
+05_Tekstur_Gambar;papan_toilet.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/papan_toilet.png;11.0;game
+02_Model_3D;paper.obj;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/paper.obj;14.2;game
+05_Tekstur_Gambar;paving.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/paving.png;915.5;game
+05_Tekstur_Gambar;paving_normal.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/paving_normal.png;1330.0;game
+05_Tekstur_Gambar;penahan_roda.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/penahan_roda.png;39.8;game
+02_Model_3D;Pistol.obj;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/Pistol.obj;17.6;game
+05_Tekstur_Gambar;plat_mobil.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/plat_mobil.png;7.3;game
+05_Tekstur_Gambar;plat_motor.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/plat_motor.png;4.6;game
+05_Tekstur_Gambar;plester_pos.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/plester_pos.png;1284.2;game
+05_Tekstur_Gambar;plester_pos_normal.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/plester_pos_normal.png;1794.3;game
+02_Model_3D;PosSatpam.obj;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/PosSatpam.obj;51.2;game
+05_Tekstur_Gambar;rumput.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/rumput.png;1269.6;game
+02_Model_3D;Satpam.obj;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/Satpam.obj;251.8;game
+05_Tekstur_Gambar;seragam_krem.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/seragam_krem.png;331.6;game
+05_Tekstur_Gambar;slide_E.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/slide_E.png;63.6;game
+05_Tekstur_Gambar;slide_F.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/slide_F.png;63.6;game
+05_Tekstur_Gambar;tanda_apar.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/tanda_apar.png;3.5;game
+05_Tekstur_Gambar;tosca_gedung.png;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Model/tosca_gedung.png;522.3;game
+11_Script;InteraksiGedungEF.cs;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Scripts/Horor/InteraksiGedungEF.cs;4.7;game
+11_Script;LampuBerkedip.cs;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Scripts/Horor/LampuBerkedip.cs;0.9;game
+11_Script;LokerAnimasi.cs;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Scripts/Horor/LokerAnimasi.cs;3.8;game
+11_Script;SatpamGerakHalus.cs;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Scripts/Horor/SatpamGerakHalus.cs;20.2;game
+11_Script;SatpamTerdekat.cs;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Scripts/Horor/SatpamTerdekat.cs;2.2;game
+11_Script;ItemInteraktif.cs;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Scripts/ItemInteraktif.cs;4.2;game
+11_Script;MobilParkir.cs;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Scripts/MobilParkir.cs;0.5;game
+11_Script;PintuInteraktif.cs;Assets/geditk/GedungEF_ITK_Horor_Unity/GedungEF_ITK/Scripts/PintuInteraktif.cs;11.0;game
+05_Tekstur_Gambar;Lantaibawah1_diff.png;Assets/geditk/Lantaibawah1_diff.png;85.4;game
+04_Material;Lantaibawah1_diff.mat;Assets/geditk/Materials/Lantaibawah1_diff.mat;3.8;game
+04_Material;Tangga1_diff.mat;Assets/geditk/Materials/Tangga1_diff.mat;3.8;game
+05_Tekstur_Gambar;Tangga1_diff.png;Assets/geditk/Tangga1_diff.png;10.1;game
+03_Prefab;GedITK.prefab;Assets/geditk1/GedITK.prefab;3512.7;game
+04_Material;Part229_diff.mat;Assets/geditk1/GedITK/Materials/Part229_diff.mat;3.9;game
+04_Material;Part233_diff.mat;Assets/geditk1/GedITK/Materials/Part233_diff.mat;3.9;game
+04_Material;Window1_diff.mat;Assets/geditk1/GedITK/Materials/Window1_diff.mat;3.9;game
+05_Tekstur_Gambar;Part229_diff.png;Assets/geditk1/GedITK/Part229_diff.png;6.5;game
+05_Tekstur_Gambar;Part233_diff.png;Assets/geditk1/GedITK/Part233_diff.png;9.0;game
+05_Tekstur_Gambar;Window1_diff.png;Assets/geditk1/GedITK/Window1_diff.png;32.7;game
+02_Model_3D;LabTerpadu2_ITK.obj;Assets/geditk1/LabTerpadu2_ITK_v3_Unity/LabTerpadu2_ITK/model/LabTerpadu2_ITK.obj;15210.0;game
+14_Lain_Lain;InputSystem_Actions.inputactions;Assets/InputSystem_Actions.inputactions;40.0;game
+04_Material;keypad_buttonMaterial_urp.mat;Assets/Keypad/Materials/Urp/keypad_buttonMaterial_urp.mat;3.9;game
+04_Material;keypad_panelmaterial_urp.mat;Assets/Keypad/Materials/Urp/keypad_panelmaterial_urp.mat;4.2;game
+02_Model_3D;KeypadMeshUrp.fbx;Assets/Keypad/Models/KeypadMeshUrp.fbx;63.5;game
+05_Tekstur_Gambar;Button_albedo.png;Assets/Keypad/Textures/Button_albedo.png;1240.6;game
+05_Tekstur_Gambar;Button_normal.png;Assets/Keypad/Textures/Button_normal.png;3026.7;game
+05_Tekstur_Gambar;Panel_albedoo.png;Assets/Keypad/Textures/Panel_albedoo.png;1621.9;game
+05_Tekstur_Gambar;Panel_emissive2.png;Assets/Keypad/Textures/Panel_emissive2.png;12.4;game
+05_Tekstur_Gambar;Panel_normale.png;Assets/Keypad/Textures/Panel_normale.png;1059.9;game
+02_Model_3D;locker_0001.fbx;Assets/Locker_HQ/3dobjects/locker_0001.fbx;95.6;game
+02_Model_3D;Chair.fbx;Assets/MarioParadiso/Chair/Meshes/Chair.fbx;378.9;game
+04_Material;LangitMalam.mat;Assets/Material/LangitMalam.mat;4.7;game
+02_Model_3D;Lounge-Chair-2013-VRay-fbx.fbx;Assets/Material/Materials/Lounge-Chair-2013-VRay-fbx.fbx;5318.1;game
+04_Material;Lampu_Jalan_Menyala.mat;Assets/Materials/SuasanaMalam/Lampu_Jalan_Menyala.mat;3.8;game
+05_Tekstur_Gambar;Badge_D.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/Badge_D.png;101.9;game
+05_Tekstur_Gambar;Car_Volkswagen_GolfGTi_2016_Engine_D.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/Car_Volkswagen_GolfGTi_2016_Engine_D.png;32.5;game
+05_Tekstur_Gambar;Car_Volkswagen_GolfGTi_2016_Engine_NO.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/Car_Volkswagen_GolfGTi_2016_Engine_NO.png;302.8;game
+05_Tekstur_Gambar;car_volkswagen_golfgti_2016_grillea_no.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/car_volkswagen_golfgti_2016_grillea_no.png;20.2;game
+05_Tekstur_Gambar;Car_Volkswagen_GolfGTi_2016_Interior_D.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/Car_Volkswagen_GolfGTi_2016_Interior_D.png;122.3;game
+05_Tekstur_Gambar;Car_Volkswagen_GolfGTi_2016_Interior_NO.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/Car_Volkswagen_GolfGTi_2016_Interior_NO.png;260.5;game
+05_Tekstur_Gambar;Car_Volkswagen_GolfGTi_2016_InteriorTiled_D.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/Car_Volkswagen_GolfGTi_2016_InteriorTiled_D.png;2.5;game
+05_Tekstur_Gambar;Car_Volkswagen_GolfGTi_2016_Light_SetA_D.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/Car_Volkswagen_GolfGTi_2016_Light_SetA_D.png;344.2;game
+05_Tekstur_Gambar;Car_Volkswagen_GolfGTi_2016_Light_SetA_IN_ND.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/Car_Volkswagen_GolfGTi_2016_Light_SetA_IN_ND.png;348.5;game
+05_Tekstur_Gambar;Car_Volkswagen_GolfGTi_2016_Rim_N.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/Car_Volkswagen_GolfGTi_2016_Rim_N.png;77.0;game
+05_Tekstur_Gambar;Car_Volkswagen_GolfGTi_2016_RimBadge_N.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/Car_Volkswagen_GolfGTi_2016_RimBadge_N.png;37.2;game
+02_Model_3D;FINAL_MODEL_16.fbx;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/FINAL_MODEL_16.fbx;7298.9;game
+05_Tekstur_Gambar;Global_Texture_Calliper_Normal.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/Global_Texture_Calliper_Normal.png;509.6;game
+05_Tekstur_Gambar;RimBadge_D.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/RimBadge_D.png;23.7;game
+05_Tekstur_Gambar;Volkswagen_GolfGTI_2014_Wheel1A_DiffuseAOSO.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/Volkswagen_GolfGTI_2014_Wheel1A_DiffuseAOSO.png;139.2;game
+05_Tekstur_Gambar;Volkswagen_GolfGTI_2014_Wheel1A_Normal.png;Assets/Models/2016-volkswagen-golf-gti-clubsport-mk7/source/FINAL_MODEL_16/Volkswagen_GolfGTI_2014_Wheel1A_Normal.png;134.5;game
+02_Model_3D;fireextinguisher.fbx;Assets/Models/APAR/fireextinguisher.fbx;50.4;game
+04_Material;APAR_Abu.mat;Assets/Models/APAR/Materials/APAR_Abu.mat;3.8;game
+04_Material;APAR_Gelap.mat;Assets/Models/APAR/Materials/APAR_Gelap.mat;3.8;game
+04_Material;APAR_Hitam.mat;Assets/Models/APAR/Materials/APAR_Hitam.mat;3.8;game
+04_Material;APAR_Merah.mat;Assets/Models/APAR/Materials/APAR_Merah.mat;3.8;game
+04_Material;APAR_Semprot.mat;Assets/Models/APAR/Materials/APAR_Semprot.mat;2.5;game
+04_Material;Erlenmeyer_Gabus.mat;Assets/Models/APAR/Materials/Erlenmeyer_Gabus.mat;3.8;game
+07_Audio;SuaraSemprotAPAR.wav;Assets/Models/APAR/SuaraSemprotAPAR.wav;53.0;game
+04_Material;DefaultMaterial_Asli.mat;Assets/Models/Bensin/Materials/DefaultMaterial_Asli.mat;4.1;game
+02_Model_3D;fuelcan_LP.fbx;Assets/Models/Bensin/source/fuelcan_LP.fbx;196.5;game
+05_Tekstur_Gambar;DefaultMaterial_BaseColor.png;Assets/Models/Bensin/textures/DefaultMaterial_BaseColor.png;9884.4;game
+05_Tekstur_Gambar;DefaultMaterial_Metallic.png;Assets/Models/Bensin/textures/DefaultMaterial_Metallic.png;989.7;game
+05_Tekstur_Gambar;DefaultMaterial_Normal.png;Assets/Models/Bensin/textures/DefaultMaterial_Normal.png;9382.6;game
+04_Material;Geladeira_Coca.mat;Assets/Models/coca-cola-refrigerator/Materials/Geladeira_Coca.mat;3.9;game
+02_Model_3D;322349c2-62e1-4699-bd28-a002cea9cdcd.obj;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd.obj;3349.9;game
+05_Tekstur_Gambar;10001-ilustrasi-snack-ilustrasi-jajanan-unsplash-atnicosmit99.jpg;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd/food-collection-game-ready/source/chest-freezer/source/chest-freezer-obj 1/10001-ilustrasi-snack-ilustrasi-jajanan-unsplash-atnicosmit99.jpg;154.9;game
+05_Tekstur_Gambar;aneka-minuman--0-2325b4769672445c.jpg;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd/food-collection-game-ready/source/chest-freezer/source/chest-freezer-obj 1/aneka-minuman--0-2325b4769672445c.jpg;104.0;game
+02_Model_3D;chest-freezer.obj;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd/food-collection-game-ready/source/chest-freezer/source/chest-freezer-obj 1/chest-freezer.obj;7.3;game
+05_Tekstur_Gambar;chest-freezer-texture.jpg;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd/food-collection-game-ready/source/chest-freezer/source/chest-freezer-obj 1/chest-freezer-texture.jpg;9.3;game
+04_Material;10001-ilustrasi-snack-ilustrasi-jajanan-unsplash-atnicosmit99.mat;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd/food-collection-game-ready/source/chest-freezer/source/chest-freezer-obj 1/Materials/10001-ilustrasi-snack-ilustrasi-jajanan-unsplash-atnicosmit99.mat;4.0;game
+04_Material;aneka-minuman--0-2325b4769672445c.mat;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd/food-collection-game-ready/source/chest-freezer/source/chest-freezer-obj 1/Materials/aneka-minuman--0-2325b4769672445c.mat;3.9;game
+02_Model_3D;SM_Food_Collection_01.fbx;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd/food-collection-game-ready/source/SM_Food_Collection_01.fbx;1005.6;game
+05_Tekstur_Gambar;T_Bottles_Collection_01_C.png;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd/food-collection-game-ready/textures/T_Bottles_Collection_01_C.png;9347.5;game
+05_Tekstur_Gambar;T_Food_Collection_01_C.png;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd/food-collection-game-ready/textures/T_Food_Collection_01_C.png;8221.8;game
+05_Tekstur_Gambar;Geladeira_Temperatura.jpg;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd/Geladeira_Temperatura.jpg;15.2;game
+02_Model_3D;Glass+Display+Cabinet.fbx;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd/Glass+Display+Cabinet.fbx;58.9;game
+04_Material;Geladeira_Coca.mat;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd/Materials/Geladeira_Coca.mat;3.9;game
+04_Material;Geladeira_Temperatura.mat;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd/Materials/Geladeira_Temperatura.mat;3.9;game
+02_Model_3D;Table.fbx;Assets/Models/coca-cola-refrigerator/source/CocaColaRefrigerator_obj/322349c2-62e1-4699-bd28-a002cea9cdcd/Table.fbx;91.7;game
+05_Tekstur_Gambar;Geladeira_Coca.jpeg;Assets/Models/coca-cola-refrigerator/textures/Geladeira_Coca.jpeg;717.6;game
+03_Prefab;Desk Table Black.prefab;Assets/Models/Desk Table/Desk Table Black.prefab;9.7;game
+02_Model_3D;desk_table.fbx;Assets/Models/Desk Table/Models/desk_table.fbx;46.1;game
+04_Material;desk_table.mat;Assets/Models/Desk Table/Models/Materials/desk_table.mat;4.0;game
+04_Material;desk_table0.mat;Assets/Models/Desk Table/Models/Materials/desk_table0.mat;2.9;game
+04_Material;desk_table11.mat;Assets/Models/Desk Table/Models/Materials/desk_table11.mat;2.9;game
+05_Tekstur_Gambar;desk_table_normal.png;Assets/Models/Desk Table/Models/Textures/desk_table_normal.png;24.0;game
+05_Tekstur_Gambar;desk_table_occlusion.png;Assets/Models/Desk Table/Models/Textures/desk_table_occlusion.png;565.5;game
+05_Tekstur_Gambar;desk_table0.tga;Assets/Models/Desk Table/Models/Textures/desk_table0.tga;16384.0;game
+05_Tekstur_Gambar;desk_table2.tga;Assets/Models/Desk Table/Models/Textures/desk_table2.tga;16384.0;game
+02_Model_3D;default_Tunggal.asset;Assets/Models/Erlenmeyer/BotolTunggal/default_Tunggal.asset;231.7;game
+02_Model_3D;tall potion.obj;Assets/Models/Erlenmeyer/tall potion.obj;721.9;game
+02_Model_3D;cabinet_1.fbx;Assets/Models/FBX/cabinet_1.fbx;130.3;game
+02_Model_3D;chair.fbx;Assets/Models/FBX/chair.fbx;39.6;game
+02_Model_3D;Clock.fbx;Assets/Models/FBX/Clock+Fbx/Clock.fbx;282.3;game
+04_Material;Clock 1.mat;Assets/Models/FBX/Clock+Fbx/Materials/Clock 1.mat;3.9;game
+04_Material;Clock.mat;Assets/Models/FBX/Clock+Fbx/Materials/Clock.mat;3.9;game
+05_Tekstur_Gambar;Clock.jpg;Assets/Models/FBX/Clock+Fbx/textures/Clock.jpg;242.3;game
+02_Model_3D;door_1.fbx;Assets/Models/FBX/door_1.fbx;97.3;game
+02_Model_3D;Exit_sign.fbx;Assets/Models/FBX/Exit_sign.fbx;15.4;game
+02_Model_3D;floor_tile_2.fbx;Assets/Models/FBX/floor_tile_2.fbx;14.9;game
+05_Tekstur_Gambar;images.jpg;Assets/Models/FBX/images.jpg;23.6;game
+05_Tekstur_Gambar;images.png;Assets/Models/FBX/images.png;0.3;game
+02_Model_3D;IV_Bag.fbx;Assets/Models/FBX/IV_Bag.fbx;51.7;game
+02_Model_3D;IV_Bag_holder.fbx;Assets/Models/FBX/IV_Bag_holder.fbx;117.5;game
+05_Tekstur_Gambar;kayu.jpg;Assets/Models/FBX/kayu.jpg;25.0;game
+04_Material;images 1.mat;Assets/Models/FBX/Materials/images 1.mat;3.9;game
+04_Material;images.mat;Assets/Models/FBX/Materials/images.mat;3.9;game
+04_Material;kayu.mat;Assets/Models/FBX/Materials/kayu.mat;3.9;game
+02_Model_3D;pillar.fbx;Assets/Models/FBX/pillar.fbx;24.0;game
+02_Model_3D;tile_corner.fbx;Assets/Models/FBX/tile_corner.fbx;23.5;game
+02_Model_3D;tile_doorway_1.fbx;Assets/Models/FBX/tile_doorway_1.fbx;31.3;game
+02_Model_3D;fence concrete.fbx;Assets/Models/fence-concrete-15mb/source/fence concrete.fbx;100.2;game
+02_Model_3D;Hospital+Room+Illustration+FBX_File.fbx;Assets/Models/Hospital+Room+Illustration+FBX_File.fbx;4453.2;game
+02_Model_3D;keycard.obj;Assets/Models/Keycard/keycard.obj;4.0;game
+02_Model_3D;KeyPadTrue.fbx;Assets/Models/Keypad/KeyPadTrue.fbx;79.9;game
+04_Material;Key_Body_Asli.mat;Assets/Models/KunciMotor/Materials/Key_Body_Asli.mat;3.9;game
+04_Material;Keyh_Metal_Asli.mat;Assets/Models/KunciMotor/Materials/Keyh_Metal_Asli.mat;4.0;game
+04_Material;Logo_Asli.mat;Assets/Models/KunciMotor/Materials/Logo_Asli.mat;3.9;game
+04_Material;Ring_Asli.mat;Assets/Models/KunciMotor/Materials/Ring_Asli.mat;4.0;game
+02_Model_3D;Key 02.fbx;Assets/Models/KunciMotor/source/Key 02.fbx;408.8;game
+05_Tekstur_Gambar;Key_02_Key_Body_BaseColor.png;Assets/Models/KunciMotor/textures/Key_02_Key_Body_BaseColor.png;9037.3;game
+05_Tekstur_Gambar;Key_02_Keyh_Metal_BaseColor.png;Assets/Models/KunciMotor/textures/Key_02_Keyh_Metal_BaseColor.png;63.0;game
+05_Tekstur_Gambar;Key_02_Keyh_Metal_Metallic.png;Assets/Models/KunciMotor/textures/Key_02_Keyh_Metal_Metallic.png;30.5;game
+05_Tekstur_Gambar;Key_02_Logo_BaseColor.png;Assets/Models/KunciMotor/textures/Key_02_Logo_BaseColor.png;3559.4;game
+05_Tekstur_Gambar;Key_02_Ring_BaseColor.png;Assets/Models/KunciMotor/textures/Key_02_Ring_BaseColor.png;63.0;game
+05_Tekstur_Gambar;Key_02_Ring_Metallic.png;Assets/Models/KunciMotor/textures/Key_02_Ring_Metallic.png;30.5;game
+02_Model_3D;LabTerpadu2_ITK.obj;Assets/Models/LabTerpadu2/LabTerpadu2_ITK.obj;13881.2;game
+04_Material;ac_putih.mat;Assets/Models/LabTerpadu2/Materials/ac_putih.mat;3.8;game
+04_Material;acp_kuning.mat;Assets/Models/LabTerpadu2/Materials/acp_kuning.mat;3.8;game
+04_Material;aspal.mat;Assets/Models/LabTerpadu2/Materials/aspal.mat;3.8;game
+04_Material;atap_metal.mat;Assets/Models/LabTerpadu2/Materials/atap_metal.mat;3.8;game
+04_Material;baja_abu.mat;Assets/Models/LabTerpadu2/Materials/baja_abu.mat;3.8;game
+04_Material;ban.mat;Assets/Models/LabTerpadu2/Materials/ban.mat;3.8;game
+04_Material;batang.mat;Assets/Models/LabTerpadu2/Materials/batang.mat;3.8;game
+04_Material;beton.mat;Assets/Models/LabTerpadu2/Materials/beton.mat;3.8;game
+04_Material;bolder_hitam.mat;Assets/Models/LabTerpadu2/Materials/bolder_hitam.mat;3.8;game
+04_Material;bolder_kuning.mat;Assets/Models/LabTerpadu2/Materials/bolder_kuning.mat;3.8;game
+02_Model_3D;Bolder_Tanggul_Mesh.asset;Assets/Models/LabTerpadu2/Materials/Bolder_Tanggul_Mesh.asset;7.3;game
+04_Material;botol_coklat.mat;Assets/Models/LabTerpadu2/Materials/botol_coklat.mat;3.8;game
+04_Material;botol_putih.mat;Assets/Models/LabTerpadu2/Materials/botol_putih.mat;3.8;game
+04_Material;busa_hitam.mat;Assets/Models/LabTerpadu2/Materials/busa_hitam.mat;3.8;game
+04_Material;cermin.mat;Assets/Models/LabTerpadu2/Materials/cermin.mat;3.8;game
+04_Material;daun.mat;Assets/Models/LabTerpadu2/Materials/daun.mat;3.8;game
+04_Material;daun_muda.mat;Assets/Models/LabTerpadu2/Materials/daun_muda.mat;3.8;game
+04_Material;dinding_dalam.mat;Assets/Models/LabTerpadu2/Materials/dinding_dalam.mat;3.8;game
+04_Material;epoxy.mat;Assets/Models/LabTerpadu2/Materials/epoxy.mat;3.8;game
+04_Material;grill.mat;Assets/Models/LabTerpadu2/Materials/grill.mat;3.8;game
+04_Material;grill_ac.mat;Assets/Models/LabTerpadu2/Materials/grill_ac.mat;3.8;game
+04_Material;helm_tosca.mat;Assets/Models/LabTerpadu2/Materials/helm_tosca.mat;3.8;game
+04_Material;jaring_hitam.mat;Assets/Models/LabTerpadu2/Materials/jaring_hitam.mat;3.8;game
+04_Material;kabinet_abu.mat;Assets/Models/LabTerpadu2/Materials/kabinet_abu.mat;3.8;game
+04_Material;kabinet_pintu.mat;Assets/Models/LabTerpadu2/Materials/kabinet_pintu.mat;3.8;game
+04_Material;kabinet_putih.mat;Assets/Models/LabTerpadu2/Materials/kabinet_putih.mat;3.8;game
+04_Material;kaca.mat;Assets/Models/LabTerpadu2/Materials/kaca.mat;3.9;game
+04_Material;kaca_gelap.mat;Assets/Models/LabTerpadu2/Materials/kaca_gelap.mat;3.9;game
+04_Material;kain_biru.mat;Assets/Models/LabTerpadu2/Materials/kain_biru.mat;3.8;game
+04_Material;karpet.mat;Assets/Models/LabTerpadu2/Materials/karpet.mat;3.8;game
+04_Material;kayu_muda.mat;Assets/Models/LabTerpadu2/Materials/kayu_muda.mat;3.8;game
+04_Material;kayu_palet.mat;Assets/Models/LabTerpadu2/Materials/kayu_palet.mat;3.8;game
+04_Material;kayu_pintu.mat;Assets/Models/LabTerpadu2/Materials/kayu_pintu.mat;3.8;game
+04_Material;keramik_dinding.mat;Assets/Models/LabTerpadu2/Materials/keramik_dinding.mat;3.8;game
+04_Material;keramik_lantai.mat;Assets/Models/LabTerpadu2/Materials/keramik_lantai.mat;3.8;game
+04_Material;kertas.mat;Assets/Models/LabTerpadu2/Materials/kertas.mat;3.8;game
+04_Material;kerucut_oranye.mat;Assets/Models/LabTerpadu2/Materials/kerucut_oranye.mat;3.8;game
+04_Material;kipas_gelap.mat;Assets/Models/LabTerpadu2/Materials/kipas_gelap.mat;3.8;game
+04_Material;kolom_kuning.mat;Assets/Models/LabTerpadu2/Materials/kolom_kuning.mat;3.8;game
+04_Material;kulkas_putih.mat;Assets/Models/LabTerpadu2/Materials/kulkas_putih.mat;3.8;game
+04_Material;kursi_hitam.mat;Assets/Models/LabTerpadu2/Materials/kursi_hitam.mat;3.8;game
+04_Material;kusen_putih.mat;Assets/Models/LabTerpadu2/Materials/kusen_putih.mat;3.8;game
+04_Material;lampu.mat;Assets/Models/LabTerpadu2/Materials/lampu.mat;3.8;game
+04_Material;layar_putih.mat;Assets/Models/LabTerpadu2/Materials/layar_putih.mat;3.8;game
+04_Material;led_biru.mat;Assets/Models/LabTerpadu2/Materials/led_biru.mat;3.8;game
+04_Material;led_hijau.mat;Assets/Models/LabTerpadu2/Materials/led_hijau.mat;3.8;game
+04_Material;lisplang.mat;Assets/Models/LabTerpadu2/Materials/lisplang.mat;3.8;game
+04_Material;logam_abu.mat;Assets/Models/LabTerpadu2/Materials/logam_abu.mat;3.8;game
+04_Material;logam_krom.mat;Assets/Models/LabTerpadu2/Materials/logam_krom.mat;3.8;game
+04_Material;logam_putih.mat;Assets/Models/LabTerpadu2/Materials/logam_putih.mat;3.8;game
+04_Material;loker_putih.mat;Assets/Models/LabTerpadu2/Materials/loker_putih.mat;3.8;game
+04_Material;marka_putih.mat;Assets/Models/LabTerpadu2/Materials/marka_putih.mat;3.8;game
+04_Material;meja_atas.mat;Assets/Models/LabTerpadu2/Materials/meja_atas.mat;3.8;game
+04_Material;meja_epoksi.mat;Assets/Models/LabTerpadu2/Materials/meja_epoksi.mat;3.8;game
+04_Material;meja_wastafel.mat;Assets/Models/LabTerpadu2/Materials/meja_wastafel.mat;3.8;game
+04_Material;mobil_abu.mat;Assets/Models/LabTerpadu2/Materials/mobil_abu.mat;3.8;game
+04_Material;mobil_hijau.mat;Assets/Models/LabTerpadu2/Materials/mobil_hijau.mat;3.8;game
+04_Material;mobil_putih.mat;Assets/Models/LabTerpadu2/Materials/mobil_putih.mat;3.8;game
+04_Material;motor_biru.mat;Assets/Models/LabTerpadu2/Materials/motor_biru.mat;3.8;game
+04_Material;motor_hitam.mat;Assets/Models/LabTerpadu2/Materials/motor_hitam.mat;3.8;game
+04_Material;motor_merah.mat;Assets/Models/LabTerpadu2/Materials/motor_merah.mat;3.8;game
+04_Material;motor_putih.mat;Assets/Models/LabTerpadu2/Materials/motor_putih.mat;3.8;game
+04_Material;papan_kuning.mat;Assets/Models/LabTerpadu2/Materials/papan_kuning.mat;3.8;game
+04_Material;partisi_putih.mat;Assets/Models/LabTerpadu2/Materials/partisi_putih.mat;3.8;game
+04_Material;partisi_toilet.mat;Assets/Models/LabTerpadu2/Materials/partisi_toilet.mat;3.8;game
+04_Material;paving.mat;Assets/Models/LabTerpadu2/Materials/paving.mat;3.8;game
+04_Material;PintuLab_Belakang.mat;Assets/Models/LabTerpadu2/Materials/PintuLab_Belakang.mat;3.9;game
+04_Material;PintuLab_Depan.mat;Assets/Models/LabTerpadu2/Materials/PintuLab_Depan.mat;3.9;game
+04_Material;plafon.mat;Assets/Models/LabTerpadu2/Materials/plafon.mat;3.8;game
+04_Material;plastik_hitam.mat;Assets/Models/LabTerpadu2/Materials/plastik_hitam.mat;3.8;game
+04_Material;plester_putih.mat;Assets/Models/LabTerpadu2/Materials/plester_putih.mat;3.8;game
+02_Model_3D;Pohon_Pembatas_Mesh.asset;Assets/Models/LabTerpadu2/Materials/Pohon_Pembatas_Mesh.asset;13.3;game
+04_Material;pot_abu.mat;Assets/Models/LabTerpadu2/Materials/pot_abu.mat;3.8;game
+04_Material;rambu_biru.mat;Assets/Models/LabTerpadu2/Materials/rambu_biru.mat;3.8;game
+04_Material;rambu_hijau.mat;Assets/Models/LabTerpadu2/Materials/rambu_hijau.mat;3.8;game
+04_Material;rambu_merah.mat;Assets/Models/LabTerpadu2/Materials/rambu_merah.mat;3.8;game
+04_Material;rangka_gelap.mat;Assets/Models/LabTerpadu2/Materials/rangka_gelap.mat;3.8;game
+04_Material;rumput.mat;Assets/Models/LabTerpadu2/Materials/rumput.mat;3.8;game
+04_Material;sabun.mat;Assets/Models/LabTerpadu2/Materials/sabun.mat;3.8;game
+04_Material;sanitair.mat;Assets/Models/LabTerpadu2/Materials/sanitair.mat;3.8;game
+04_Material;sanitair_dudukan.mat;Assets/Models/LabTerpadu2/Materials/sanitair_dudukan.mat;3.8;game
+04_Material;screen_ornamen.mat;Assets/Models/LabTerpadu2/Materials/screen_ornamen.mat;3.8;game
+04_Material;sirip_abu.mat;Assets/Models/LabTerpadu2/Materials/sirip_abu.mat;3.8;game
+04_Material;sirip_coklat.mat;Assets/Models/LabTerpadu2/Materials/sirip_coklat.mat;3.8;game
+04_Material;stainless.mat;Assets/Models/LabTerpadu2/Materials/stainless.mat;3.8;game
+04_Material;talud.mat;Assets/Models/LabTerpadu2/Materials/talud.mat;3.8;game
+02_Model_3D;Tanggul_Jembatan_Mesh.asset;Assets/Models/LabTerpadu2/Materials/Tanggul_Jembatan_Mesh.asset;6.0;game
+04_Material;tong_merah.mat;Assets/Models/LabTerpadu2/Materials/tong_merah.mat;3.8;game
+04_Material;vinyl_kayu.mat;Assets/Models/LabTerpadu2/Materials/vinyl_kayu.mat;3.8;game
+02_Model_3D;PintuLab_77x218.fbx;Assets/Models/LabTerpadu2/PintuFoto/PintuLab_77x218.fbx;26.6;game
+02_Model_3D;PintuLab_81x208.fbx;Assets/Models/LabTerpadu2/PintuFoto/PintuLab_81x208.fbx;26.6;game
+02_Model_3D;PintuLab_87x208.fbx;Assets/Models/LabTerpadu2/PintuFoto/PintuLab_87x208.fbx;26.6;game
+02_Model_3D;PintuLab_91x208.fbx;Assets/Models/LabTerpadu2/PintuFoto/PintuLab_91x208.fbx;26.6;game
+02_Model_3D;PintuLab_96x228.fbx;Assets/Models/LabTerpadu2/PintuFoto/PintuLab_96x228.fbx;26.6;game
+04_Material;PintuPutih.mat;Assets/Models/LabTerpadu2/PintuPutih/PintuPutih.mat;3.8;game
+02_Model_3D;PintuPutih_85.fbx;Assets/Models/LabTerpadu2/PintuPutih/PintuPutih_85.fbx;19.3;game
+04_Material;PintuServer.mat;Assets/Models/LabTerpadu2/PintuServer/PintuServer.mat;3.8;game
+02_Model_3D;PintuServer_95.fbx;Assets/Models/LabTerpadu2/PintuServer/PintuServer_95.fbx;148.4;game
+05_Tekstur_Gambar;PintuLab_Belakang.png;Assets/Models/LabTerpadu2/PintuTekstur/PintuLab_Belakang.png;404.6;game
+05_Tekstur_Gambar;PintuLab_Depan.png;Assets/Models/LabTerpadu2/PintuTekstur/PintuLab_Depan.png;439.6;game
+04_Material;Keys_Material.mat;Assets/Models/Laptop/Keys_Material.mat;4.0;game
+04_Material;Laptop_Material.mat;Assets/Models/Laptop/Laptop_Material.mat;4.2;game
+02_Model_3D;LaptopSET.fbx;Assets/Models/Laptop/source/LaptopSET.fbx;195.8;game
+05_Tekstur_Gambar;Keys_Base_Color.png;Assets/Models/Laptop/textures/Keys_Base_Color.png;94.9;game
+05_Tekstur_Gambar;Keys_Mixed_AO.png;Assets/Models/Laptop/textures/Keys_Mixed_AO.png;3432.0;game
+05_Tekstur_Gambar;Keys_Normal_DirectX.png;Assets/Models/Laptop/textures/Keys_Normal_DirectX.png;22.7;game
+05_Tekstur_Gambar;Laptop_Base_Color.png;Assets/Models/Laptop/textures/Laptop_Base_Color.png;3098.2;game
+05_Tekstur_Gambar;Laptop_Metallic.png;Assets/Models/Laptop/textures/Laptop_Metallic.png;145.1;game
+05_Tekstur_Gambar;Laptop_Mixed_AO.png;Assets/Models/Laptop/textures/Laptop_Mixed_AO.png;1979.6;game
+05_Tekstur_Gambar;Laptop_Normal_DirectX.png;Assets/Models/Laptop/textures/Laptop_Normal_DirectX.png;3100.9;game
+02_Model_3D;M9+Beretta.fbx;Assets/Models/M9+Beretta.fbx;3725.0;game
+02_Model_3D;22. MEJA KAYU WARUNG.obj;Assets/Models/meja-kayu-warung-wss/source/MEJA KAYU WARUNG WSS/22. MEJA KAYU WARUNG.obj;47.5;game
+05_Tekstur_Gambar;images (2).jpg;Assets/Models/meja-kayu-warung-wss/source/MEJA KAYU WARUNG WSS/images (2).jpg;39.7;game
+04_Material;images (2).mat;Assets/Models/meja-kayu-warung-wss/source/MEJA KAYU WARUNG WSS/Materials/images (2).mat;3.9;game
+04_Material;Pine_Knotty_Wooden_Texture_for_Logo_Design.mat;Assets/Models/meja-kayu-warung-wss/source/MEJA KAYU WARUNG WSS/Materials/Pine_Knotty_Wooden_Texture_for_Logo_Design.mat;3.9;game
+04_Material;URBAN_HARDWOODS_1.mat;Assets/Models/meja-kayu-warung-wss/source/MEJA KAYU WARUNG WSS/Materials/URBAN_HARDWOODS_1.mat;3.9;game
+05_Tekstur_Gambar;Pine_Knotty_Wooden_Texture_for_Logo_Design.jpg;Assets/Models/meja-kayu-warung-wss/source/MEJA KAYU WARUNG WSS/Pine_Knotty_Wooden_Texture_for_Logo_Design.jpg;47.0;game
+05_Tekstur_Gambar;URBAN_HARDWOODS_1.jpg;Assets/Models/meja-kayu-warung-wss/source/MEJA KAYU WARUNG WSS/URBAN_HARDWOODS_1.jpg;1171.7;game
+05_Tekstur_Gambar;Granit_BlackGalaxy.png;Assets/Models/MejaLabKimia/Granit_BlackGalaxy.png;221.3;game
+04_Material;Meja_Alas_Hitam.mat;Assets/Models/MejaLabKimia/Materials/Meja_Alas_Hitam.mat;3.8;game
+04_Material;Meja_Granit_BlackGalaxy.mat;Assets/Models/MejaLabKimia/Materials/Meja_Granit_BlackGalaxy.mat;3.9;game
+04_Material;Meja_Nikel.mat;Assets/Models/MejaLabKimia/Materials/Meja_Nikel.mat;3.9;game
+04_Material;Meja_Plastik_PutihAbu.mat;Assets/Models/MejaLabKimia/Materials/Meja_Plastik_PutihAbu.mat;3.8;game
+02_Model_3D;MejaLab_Kimia.fbx;Assets/Models/MejaLabKimia/MejaLab_Kimia.fbx;781.2;game
+05_Tekstur_Gambar;Nikel_MetallicSmoothness.png;Assets/Models/MejaLabKimia/Nikel_MetallicSmoothness.png;2307.3;game
+02_Model_3D;Modern Parking Area.fbx;Assets/Models/Modern Parking Area/Modern Parking Area.fbx;728.6;game
+05_Tekstur_Gambar;Parking-Area-Tex.png;Assets/Models/Modern Parking Area/textures/Parking-Area-Tex.png;4349.7;game
+05_Tekstur_Gambar;Props-Atlas.png;Assets/Models/Modern Parking Area/textures/Props-Atlas.png;9494.9;game
+05_Tekstur_Gambar;Vegetation-Atlas.png;Assets/Models/Modern Parking Area/textures/Vegetation-Atlas.png;16405.2;game
+04_Material;Mat_Body_Cloth.mat;Assets/Models/Monster/Materials/Mat_Body_Cloth.mat;4.0;game
+04_Material;Mat_Body_Fur.mat;Assets/Models/Monster/Materials/Mat_Body_Fur.mat;4.0;game
+04_Material;Mat_Eyes.mat;Assets/Models/Monster/Materials/Mat_Eyes.mat;4.1;game
+04_Material;Mat_Feathers.mat;Assets/Models/Monster/Materials/Mat_Feathers.mat;4.1;game
+04_Material;Mat_Leather_Belt.mat;Assets/Models/Monster/Materials/Mat_Leather_Belt.mat;4.0;game
+04_Material;Mat_Skull.mat;Assets/Models/Monster/Materials/Mat_Skull.mat;4.0;game
+08_Animasi;Monster_Shepbird.controller;Assets/Models/Monster/Monster_Shepbird.controller;7.5;game
+02_Model_3D;Monster_Shepbird.fbx;Assets/Models/Monster/Monster_Shepbird.fbx;2129.2;game
+05_Tekstur_Gambar;Mat_Body_Cloth_Ambient_occlusion.png;Assets/Models/Monster/Textures/Mat_Body_Cloth_Ambient_occlusion.png;830.3;game
+05_Tekstur_Gambar;Mat_Body_Cloth_Base_color.png;Assets/Models/Monster/Textures/Mat_Body_Cloth_Base_color.png;1421.7;game
+05_Tekstur_Gambar;Mat_Body_Cloth_Normal.png;Assets/Models/Monster/Textures/Mat_Body_Cloth_Normal.png;5329.6;game
+05_Tekstur_Gambar;Mat_Body_Fur_Ambient_occlusion.png;Assets/Models/Monster/Textures/Mat_Body_Fur_Ambient_occlusion.png;2339.9;game
+05_Tekstur_Gambar;Mat_Body_Fur_Base_color.png;Assets/Models/Monster/Textures/Mat_Body_Fur_Base_color.png;2722.8;game
+05_Tekstur_Gambar;Mat_Body_Fur_Normal.png;Assets/Models/Monster/Textures/Mat_Body_Fur_Normal.png;7957.9;game
+05_Tekstur_Gambar;Mat_Eyes_Ambient_occlusion.png;Assets/Models/Monster/Textures/Mat_Eyes_Ambient_occlusion.png;78.3;game
+05_Tekstur_Gambar;Mat_Eyes_Base_color.png;Assets/Models/Monster/Textures/Mat_Eyes_Base_color.png;47.9;game
+05_Tekstur_Gambar;Mat_Eyes_Emissive.png;Assets/Models/Monster/Textures/Mat_Eyes_Emissive.png;22.5;game
+05_Tekstur_Gambar;Mat_Eyes_Normal.png;Assets/Models/Monster/Textures/Mat_Eyes_Normal.png;266.3;game
+05_Tekstur_Gambar;Mat_Feathers_Ambient_occlusion.png;Assets/Models/Monster/Textures/Mat_Feathers_Ambient_occlusion.png;37.8;game
+05_Tekstur_Gambar;Mat_Feathers_BaseAlpha.png;Assets/Models/Monster/Textures/Mat_Feathers_BaseAlpha.png;108.4;game
+05_Tekstur_Gambar;Mat_Feathers_Normal.png;Assets/Models/Monster/Textures/Mat_Feathers_Normal.png;110.4;game
+05_Tekstur_Gambar;Mat_Leather_Belt_Ambient_occlusion.png;Assets/Models/Monster/Textures/Mat_Leather_Belt_Ambient_occlusion.png;1103.2;game
+05_Tekstur_Gambar;Mat_Leather_Belt_Base_color.png;Assets/Models/Monster/Textures/Mat_Leather_Belt_Base_color.png;1343.6;game
+05_Tekstur_Gambar;Mat_Leather_Belt_Normal.png;Assets/Models/Monster/Textures/Mat_Leather_Belt_Normal.png;4923.3;game
+05_Tekstur_Gambar;Mat_Skull_Ambient_occlusion.png;Assets/Models/Monster/Textures/Mat_Skull_Ambient_occlusion.png;1183.6;game
+05_Tekstur_Gambar;Mat_Skull_Base_color.png;Assets/Models/Monster/Textures/Mat_Skull_Base_color.png;3707.6;game
+05_Tekstur_Gambar;Mat_Skull_Normal.png;Assets/Models/Monster/Textures/Mat_Skull_Normal.png;13853.4;game
+04_Material;SZh2I2Col2K.mat;Assets/Models/motorcycle-szh2i2-demo/Materials/SZh2I2Col2K.mat;3.9;game
+04_Material;SZH2I2Metal2K.mat;Assets/Models/motorcycle-szh2i2-demo/Materials/SZH2I2Metal2K.mat;3.9;game
+04_Material;SZH2I2Rough2k.mat;Assets/Models/motorcycle-szh2i2-demo/Materials/SZH2I2Rough2k.mat;3.9;game
+02_Model_3D;SZH2I2HDAndLDExport.fbx;Assets/Models/motorcycle-szh2i2-demo/source/SZH2I2HDAndLDExport.fbx;28200.2;game
+05_Tekstur_Gambar;SZh2I2Col2K.png;Assets/Models/motorcycle-szh2i2-demo/textures/SZh2I2Col2K.png;2156.1;game
+05_Tekstur_Gambar;SZH2I2Metal2K.png;Assets/Models/motorcycle-szh2i2-demo/textures/SZH2I2Metal2K.png;355.1;game
+05_Tekstur_Gambar;SZH2I2Rough2k.png;Assets/Models/motorcycle-szh2i2-demo/textures/SZH2I2Rough2k.png;2554.2;game
+02_Model_3D;Keyboard.fbx;Assets/Models/PerabotKomputer/Keyboard/Keyboard.fbx;24.8;game
+05_Tekstur_Gambar;Keyboard_BaseColor.png;Assets/Models/PerabotKomputer/Keyboard/Keyboard_BaseColor.png;564.6;game
+05_Tekstur_Gambar;Keyboard_MetallicSmoothness.png;Assets/Models/PerabotKomputer/Keyboard/Keyboard_MetallicSmoothness.png;413.3;game
+05_Tekstur_Gambar;Keyboard_Normal.png;Assets/Models/PerabotKomputer/Keyboard/Keyboard_Normal.png;1290.9;game
+02_Model_3D;KursiLab.fbx;Assets/Models/PerabotKomputer/KursiLab/KursiLab.fbx;211.2;game
+05_Tekstur_Gambar;KursiLab_BaseColor.png;Assets/Models/PerabotKomputer/KursiLab/KursiLab_BaseColor.png;3962.5;game
+05_Tekstur_Gambar;KursiLab_MetallicSmoothness.png;Assets/Models/PerabotKomputer/KursiLab/KursiLab_MetallicSmoothness.png;3715.8;game
+05_Tekstur_Gambar;KursiLab_Normal.png;Assets/Models/PerabotKomputer/KursiLab/KursiLab_Normal.png;4660.1;game
+04_Material;Keyboard.mat;Assets/Models/PerabotKomputer/Materials/Keyboard.mat;4.0;game
+04_Material;KursiLab.mat;Assets/Models/PerabotKomputer/Materials/KursiLab.mat;4.0;game
+04_Material;Monitor_Layar.mat;Assets/Models/PerabotKomputer/Materials/Monitor_Layar.mat;3.8;game
+04_Material;Monitor_Plastik.mat;Assets/Models/PerabotKomputer/Materials/Monitor_Plastik.mat;3.8;game
+04_Material;Monitor_Plastik2.mat;Assets/Models/PerabotKomputer/Materials/Monitor_Plastik2.mat;3.8;game
+04_Material;Monitor_Teks.mat;Assets/Models/PerabotKomputer/Materials/Monitor_Teks.mat;3.8;game
+02_Model_3D;PCScreen.fbx;Assets/Models/PerabotKomputer/Monitor/source/PCScreen.fbx;55.9;game
+02_Model_3D;toilet.fbx;Assets/Models/toilet.fbx;780.7;game
+02_Model_3D;toilet.fbx;Assets/Models/Toilet/toilet.fbx;780.7;game
+04_Material;TongSampah_Hijau.mat;Assets/Models/TongSampah/Materials/TongSampah_Hijau.mat;4.1;game
+02_Model_3D;low_fbx.fbx;Assets/Models/TongSampah/source/low_fbx.fbx;57.4;game
+05_Tekstur_Gambar;lambert2_albedo.jpg;Assets/Models/TongSampah/textures/lambert2_albedo.jpg;85.7;game
+05_Tekstur_Gambar;lambert2_AO.jpg;Assets/Models/TongSampah/textures/lambert2_AO.jpg;131.2;game
+05_Tekstur_Gambar;lambert2_MetallicSmoothness.png;Assets/Models/TongSampah/textures/lambert2_MetallicSmoothness.png;648.3;game
+05_Tekstur_Gambar;lambert2_normal.png;Assets/Models/TongSampah/textures/lambert2_normal.png;1148.5;game
+02_Model_3D;UrinalFinal.fbx;Assets/Models/Urinal/UrinalFinal.fbx;772.6;game
+02_Model_3D;Urinal+Final.fbx;Assets/Models/Urinal+Final.fbx;772.6;game
+04_Material;noFriction.physicMaterial;Assets/noFriction.physicMaterial;0.3;game
+05_Tekstur_Gambar;Crosshair_04.png;Assets/OccaSoftware/Crosshairs/Art/Textures/Crosshair_04.png;8.3;game
+02_Model_3D;Man_Mirror_TPosed_Clothed_For_SKETCHFAB.fbx;Assets/penghapus/futuristic-clothes-man-t-posed/source/Man_Mirror_TPosed_Clothed_For_SKETCHFAB.fbx;46489.9;game
+04_Material;FuseModel_Body_Diffuse.mat;Assets/penghapus/futuristic-clothes-man-t-posed/source/Materials/FuseModel_Body_Diffuse.mat;4.0;game
+05_Tekstur_Gambar;Plastic.png;Assets/penghapus/futuristic-clothes-man-t-posed/source/Plastic.png;714.3;game
+05_Tekstur_Gambar;lab-komputer-smp-negeri-12-binjai-gambar-ilustrasi-635a994a97125e5e8118b502.jpg;Assets/penghapus/lab-komputer-smp-negeri-12-binjai-gambar-ilustrasi-635a994a97125e5e8118b502.jpg;162.8;menu
+04_Material;White_board_AO.mat;Assets/penghapus/White_board_fbx/White_board/Materials/White_board_AO.mat;3.9;game
+05_Tekstur_Gambar;White_board_AO.png;Assets/penghapus/White_board_fbx/White_board/textures/White_board_AO.png;626.0;game
+02_Model_3D;White_board.fbx;Assets/penghapus/White_board_fbx/White_board/White_board.fbx;74.2;game
+02_Model_3D;011008_Banale_Weng_Lightstar.fbx;Assets/penghapus/whiteboard-eraser/source/011008_Banale_Weng_Lightstar.fbx;981.5;game
+05_Tekstur_Gambar;chrome_UP8xDYogiL.png;Assets/penghapus/whiteboard-eraser/source/chrome_UP8xDYogiL.png;0.4;game
+04_Material;chrome_UP8xDYogiL.mat;Assets/penghapus/whiteboard-eraser/source/Materials/chrome_UP8xDYogiL.mat;3.9;game
+11_Script;PlayerMovement.cs;Assets/PlayerMovement.cs;9.0;game
+07_Audio;u_g0akwz8ml1-estintor-194493.mp3;Assets/Resources/SuaraAsli/u_g0akwz8ml1-estintor-194493.mp3;995.7;Resources.Load (script)
+07_Audio;u_xg7ssi08yr-footsteps-male-362053.mp3;Assets/Resources/SuaraAsli/u_xg7ssi08yr-footsteps-male-362053.mp3;139.6;Resources.Load (script)
+07_Audio;universfield-heart-monitor-beep-153306.mp3;Assets/Resources/SuaraAsli/universfield-heart-monitor-beep-153306.mp3;257.1;Resources.Load (script)
+07_Audio;dragon-studio-epic-dragon-roar-364481.mp3;Assets/Resources/SuaraMonster/dragon-studio-epic-dragon-roar-364481.mp3;113.4;Resources.Load (script)
+01_Scene;game.unity;Assets/Scenes/game.unity;14704.9;game
+13_Data_Scene_NavMesh_Cahaya;NavMesh-GedITK.asset;Assets/Scenes/game/NavMesh-GedITK.asset;191.5;game
+01_Scene;menu.unity;Assets/Scenes/menu.unity;347.2;menu
+11_Script;AddCollidersToChildren.cs;Assets/Scripts/AddCollidersToChildren.cs;1.1;game
+11_Script;AparItem.cs;Assets/Scripts/AparItem.cs;2.7;game
+11_Script;CatatanSuasana.cs;Assets/Scripts/CatatanSuasana.cs;3.6;game
+11_Script;CrosshairHUD.cs;Assets/Scripts/CrosshairHUD.cs;5.0;game
+11_Script;DialogManager.cs;Assets/Scripts/DialogManager.cs;5.3;game
+11_Script;DialogTrigger.cs;Assets/Scripts/DialogTrigger.cs;1.2;game
+11_Script;ErlenmeyerAcak.cs;Assets/Scripts/ErlenmeyerAcak.cs;1.0;game
+11_Script;ErlenmeyerItem.cs;Assets/Scripts/ErlenmeyerItem.cs;6.1;game
+11_Script;GameManager.cs;Assets/Scripts/GameManager.cs;5.2;game
+11_Script;HidingLocker.cs;Assets/Scripts/HidingLocker.cs;2.8;game
+11_Script;HoldBreath.cs;Assets/Scripts/HoldBreath.cs;6.4;game
+11_Script;HUDController.cs;Assets/Scripts/HUDController.cs;3.2;game
+11_Script;interactor.cs;Assets/Scripts/interactor.cs;3.4;game
+11_Script;IntroTertidur.cs;Assets/Scripts/IntroTertidur.cs;8.4;game
+11_Script;ItemCerita.cs;Assets/Scripts/ItemCerita.cs;4.7;game
+11_Script;ItemSenjataEnding.cs;Assets/Scripts/ItemSenjataEnding.cs;3.9;game
+11_Script;KeycardItem.cs;Assets/Scripts/KeycardItem.cs;3.5;game
+11_Script;KeypadButton.cs;Assets/Scripts/KeypadButton.cs;0.7;game
+11_Script;KeypadKelas.cs;Assets/Scripts/KeypadKelas.cs;3.0;game
+11_Script;KeypadPuzzle.cs;Assets/Scripts/KeypadPuzzle.cs;2.6;game
+11_Script;KursiEnding.cs;Assets/Scripts/KursiEnding.cs;4.4;game
+11_Script;MainMenu.cs;Assets/Scripts/MainMenu.cs;5.5;menu
+11_Script;KreditGulir.cs;Assets/Scripts/MenuUI/KreditGulir.cs;1.3;menu
+11_Script;MenuLatarEfek.cs;Assets/Scripts/MenuUI/MenuLatarEfek.cs;1.8;menu
+11_Script;MenuTombolEfek.cs;Assets/Scripts/MenuUI/MenuTombolEfek.cs;1.6;game, menu
+11_Script;NilaiSlider.cs;Assets/Scripts/MenuUI/NilaiSlider.cs;0.7;menu
+11_Script;SliderKecerahan.cs;Assets/Scripts/MenuUI/SliderKecerahan.cs;0.9;game, menu
+11_Script;TombolModeKecerahan.cs;Assets/Scripts/MenuUI/TombolModeKecerahan.cs;0.8;game, menu
+11_Script;TutupSaatAktif.cs;Assets/Scripts/MenuUI/TutupSaatAktif.cs;0.3;game
+11_Script;MobilEnding.cs;Assets/Scripts/MobilEnding.cs;6.9;game
+11_Script;MonsterAnimasi.cs;Assets/Scripts/MonsterAnimasi.cs;1.9;game
+11_Script;MonsterNyawa.cs;Assets/Scripts/MonsterNyawa.cs;3.6;game
+11_Script;MotorCerita.cs;Assets/Scripts/MotorCerita.cs;8.4;game
+11_Script;NoteInteractable.cs;Assets/Scripts/NoteInteractable.cs;5.0;game
+11_Script;PauseMenu.cs;Assets/Scripts/PauseMenu.cs;2.2;game
+11_Script;PeekLean.cs;Assets/Scripts/PeekLean.cs;4.4;game
+11_Script;PenjelasanObjek.cs;Assets/Scripts/PenjelasanObjek.cs;0.7;menu
+11_Script;PertarunganMonster.cs;Assets/Scripts/PertarunganMonster.cs;7.6;game
+11_Script;PickupItem.cs;Assets/Scripts/PickupItem.cs;0.6;game
+11_Script;PintuKacaKartu.cs;Assets/Scripts/PintuKacaKartu.cs;3.5;game
+11_Script;PintuTeleport.cs;Assets/Scripts/PintuTeleport.cs;6.0;game
+11_Script;playerspawner.cs;Assets/Scripts/playerspawner.cs;0.6;game
+11_Script;ProyektorVideoAcak.cs;Assets/Scripts/ProyektorVideoAcak.cs;8.6;game
+11_Script;PuzzleInteractable.cs;Assets/Scripts/PuzzleInteractable.cs;1.3;game
+11_Script;SatpamAI.cs;Assets/Scripts/SatpamAI.cs;12.9;game
+11_Script;SenterPonsel.cs;Assets/Scripts/SenterPonsel.cs;1.1;game
+11_Script;StaminaDetakJantung.cs;Assets/Scripts/StaminaDetakJantung.cs;4.1;game
+11_Script;SuaraRuangKelas.cs;Assets/Scripts/SuaraRuangKelas.cs;1.8;game
+11_Script;SuasanaMalamSaatMain.cs;Assets/Scripts/SuasanaMalamSaatMain.cs;2.0;game
+11_Script;TeleportDoor.cs;Assets/Scripts/TeleportDoor.cs;1.7;game
+09_Efek_Shader_PostProcess;SampleSceneProfile.asset;Assets/Settings/SampleSceneProfile.asset;3.6;game
+07_Audio;dragon-studio-heartbeat-sound-372448.mp3;Assets/sound/dragon-studio-heartbeat-sound-372448.mp3;668.6;game
+07_Audio;dragon-studio-slow-cinematic-clock-ticking-357979.mp3;Assets/sound/dragon-studio-slow-cinematic-clock-ticking-357979.mp3;253.1;game
+07_Audio;freesound_community-breathe-in-breathe-out-101088 (1).mp3;Assets/sound/freesound_community-breathe-in-breathe-out-101088 (1).mp3;60.8;game
+07_Audio;Unstable Ambient Drone _ Dark Ambient.mp3;Assets/sound/Unstable Ambient Drone _ Dark Ambient.mp3;2056.7;menu
+07_Audio;voicebosch-heart-and-breath-suspense-196083.mp3;Assets/sound/voicebosch-heart-and-breath-suspense-196083.mp3;1313.5;game
+02_Model_3D;AirCon.FBX;Assets/spidol/AirCon.FBX;4501.9;game
+02_Model_3D;cgtrader_optimized_Edding300M_Close.fbx;Assets/spidol/cgtrader_optimized_Edding300M_Close.fbx;37.6;game
+04_Material;Ed300M_CoBlue_Base.mat;Assets/spidol/OBJECT_Edding_300_Marker/Materials/Ed300M_CoBlue_Base.mat;3.9;game
+05_Tekstur_Gambar;Ed300M_CoBlue_Base.png;Assets/spidol/OBJECT_Edding_300_Marker/Textures/Ed300M_CoBlue_Base.png;355.8;game
+02_Model_3D;Proektor.FBX;Assets/spidol/Proektor.FBX;1267.1;game
+10_Font_UI;Anton.ttf;Assets/TextMesh Pro/Examples & Extras/Fonts/Anton.ttf;41.4;Resources.Load (script)
+04_Material;Anton SDF - Drop Shadow.mat;Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Drop Shadow.mat;2.8;Resources.Load (script)
+10_Font_UI;Anton SDF.asset;Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF.asset;7.8;Resources.Load (script)
+04_Material;LiberationSans SDF - Overlay.mat;Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/LiberationSans SDF - Overlay.mat;1.7;Resources.Load (script)
+05_Tekstur_Gambar;Brushed Metal 3.jpg;Assets/TextMesh Pro/Examples & Extras/Textures/Brushed Metal 3.jpg;27.5;game
+10_Font_UI;LiberationSans.ttf;Assets/TextMesh Pro/Fonts/LiberationSans.ttf;342.0;game, menu, Resources.Load (script)
+04_Material;LiberationSans SDF - Drop Shadow.mat;Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat;2.9;Resources.Load (script)
+10_Font_UI;LiberationSans SDF - Fallback.asset;Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset;9.1;game, menu, Resources.Load (script)
+10_Font_UI;LiberationSans SDF.asset;Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset;2204.0;game, menu, Resources.Load (script)
+09_Efek_Shader_PostProcess;TMP_SDF-Mobile Overlay.shader;Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader;7.9;Resources.Load (script)
+09_Efek_Shader_PostProcess;TMP_SDF-Mobile.shader;Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader;7.8;game, menu, Resources.Load (script)
+05_Tekstur_Gambar;Gradasi_Kiri.png;Assets/UI/Menu/Gradasi_Kiri.png;0.2;game, menu
+04_Material;Judul_Glow.mat;Assets/UI/Menu/Judul_Glow.mat;1.8;game, menu
+05_Tekstur_Gambar;Vinyet.png;Assets/UI/Menu/Vinyet.png;18.5;game, menu
+06_Video;Download_1.mp4;Assets/Videos/Proyektor/Download_1.mp4;2520.6;game
+06_Video;Download_2.mp4;Assets/Videos/Proyektor/Download_2.mp4;1273.5;game
+06_Video;Download_3.mp4;Assets/Videos/Proyektor/Download_3.mp4;1282.7;game
+06_Video;Download_4.mp4;Assets/Videos/Proyektor/Download_4.mp4;1955.8;game
+06_Video;Download_5.mp4;Assets/Videos/Proyektor/Download_5.mp4;940.0;game
+06_Video;Download_6.mp4;Assets/Videos/Proyektor/Download_6.mp4;1894.8;game
+06_Video;ssstik.io_1796352761158.mp4;Assets/Videos/Proyektor/ssstik.io_1796352761158.mp4;879.0;game
+06_Video;ssstik.io_1796353335908.mp4;Assets/Videos/Proyektor/ssstik.io_1796353335908.mp4;336.3;game
+06_Video;ssstik.io_1796353463683.mp4;Assets/Videos/Proyektor/ssstik.io_1796353463683.mp4;1548.3;game
+06_Video;ssstik.io_1796353611720.mp4;Assets/Videos/Proyektor/ssstik.io_1796353611720.mp4;1905.2;game
+06_Video;ssstik.io_1796353714691.mp4;Assets/Videos/Proyektor/ssstik.io_1796353714691.mp4;7035.2;game
+06_Video;ssstik.io_1796353801447.mp4;Assets/Videos/Proyektor/ssstik.io_1796353801447.mp4;761.6;game
+06_Video;ssstik.io_1796353970828.mp4;Assets/Videos/Proyektor/ssstik.io_1796353970828.mp4;20182.5;game
+06_Video;ssstik.io_1796354067989.mp4;Assets/Videos/Proyektor/ssstik.io_1796354067989.mp4;4208.9;game
+06_Video;ssstik.io_1796354561546.mp4;Assets/Videos/Proyektor/ssstik.io_1796354561546.mp4;8614.8;game
+06_Video;ssstik.io_1796354655312.mp4;Assets/Videos/Proyektor/ssstik.io_1796354655312.mp4;2691.7;game
+06_Video;ssstik.io_1796354864534.mp4;Assets/Videos/Proyektor/ssstik.io_1796354864534.mp4;6241.2;game
+06_Video;ssstik.io_1796354901123.mp4;Assets/Videos/Proyektor/ssstik.io_1796354901123.mp4;7159.0;game
+06_Video;ssstik.io_1796354955293.mp4;Assets/Videos/Proyektor/ssstik.io_1796354955293.mp4;9694.6;game
+06_Video;ssstik.io_1796355024793.mp4;Assets/Videos/Proyektor/ssstik.io_1796355024793.mp4;10443.8;game
+06_Video;ssstik.io_1796355316788.mp4;Assets/Videos/Proyektor/ssstik.io_1796355316788.mp4;6062.0;game
+06_Video;ssstik.io_1796355434213.mp4;Assets/Videos/Proyektor/ssstik.io_1796355434213.mp4;3070.5;game
+06_Video;ssstik.io_1796355550723.mp4;Assets/Videos/Proyektor/ssstik.io_1796355550723.mp4;4334.6;game
+06_Video;ssstik.io_1796355600060.mp4;Assets/Videos/Proyektor/ssstik.io_1796355600060.mp4;774.5;game
+06_Video;ssstik.io_1796355660535.mp4;Assets/Videos/Proyektor/ssstik.io_1796355660535.mp4;609.0;game
+06_Video;ssstik.io_1796355665124.mp4;Assets/Videos/Proyektor/ssstik.io_1796355665124.mp4;4808.1;game
+06_Video;ssstik.io_1796355673066.mp4;Assets/Videos/Proyektor/ssstik.io_1796355673066.mp4;9600.4;game
+06_Video;ssstik.io_1796355747838.mp4;Assets/Videos/Proyektor/ssstik.io_1796355747838.mp4;623.5;game
+06_Video;ssstik.io_1796355803326.mp4;Assets/Videos/Proyektor/ssstik.io_1796355803326.mp4;217.2;game
+06_Video;ssstik.io_1796355940148.mp4;Assets/Videos/Proyektor/ssstik.io_1796355940148.mp4;375.2;game
+06_Video;ssstik.io_1796356058288.mp4;Assets/Videos/Proyektor/ssstik.io_1796356058288.mp4;801.1;game
+06_Video;ssstik.io_1796356342468.mp4;Assets/Videos/Proyektor/ssstik.io_1796356342468.mp4;830.4;game
+06_Video;ssstik.io_1796356511933.mp4;Assets/Videos/Proyektor/ssstik.io_1796356511933.mp4;1558.6;game
+06_Video;ssstik.io_1796356567328.mp4;Assets/Videos/Proyektor/ssstik.io_1796356567328.mp4;469.6;game
+Paket Unity (tidak disalin);NavMeshSurface Icon.png;Packages/com.unity.ai.navigation/Gizmos/NavMeshSurface Icon.png;;game
+Paket Unity (tidak disalin);NavMeshSurface.cs;Packages/com.unity.ai.navigation/Runtime/NavMeshSurface.cs;;game
+Paket Unity (tidak disalin);CmCamera@256.png;Packages/com.unity.cinemachine/Editor/EditorResources/Icons/Light/CmCamera@256.png;;game
+Paket Unity (tidak disalin);CmComponent@256.png;Packages/com.unity.cinemachine/Editor/EditorResources/Icons/Light/CmComponent@256.png;;game
+Paket Unity (tidak disalin);CmExtension@256.png;Packages/com.unity.cinemachine/Editor/EditorResources/Icons/Light/CmExtension@256.png;;game
+Paket Unity (tidak disalin);CinemachineBrain.cs;Packages/com.unity.cinemachine/Runtime/Behaviours/CinemachineBrain.cs;;game
+Paket Unity (tidak disalin);CinemachineCamera.cs;Packages/com.unity.cinemachine/Runtime/Behaviours/CinemachineCamera.cs;;game
+Paket Unity (tidak disalin);CinemachinePanTilt.cs;Packages/com.unity.cinemachine/Runtime/Components/CinemachinePanTilt.cs;;game
+Paket Unity (tidak disalin);CinemachineInputAxisController.cs;Packages/com.unity.cinemachine/Runtime/Helpers/CinemachineInputAxisController.cs;;game
+Paket Unity (tidak disalin);InputActionImporter.cs;Packages/com.unity.inputsystem/InputSystem/Editor/AssetImporter/InputActionImporter.cs;;game, menu
+Paket Unity (tidak disalin);InputSystemUIInputModule@64.png;Packages/com.unity.inputsystem/InputSystem/Editor/Icons/InputSystemUIInputModule@64.png;;game, menu
+Paket Unity (tidak disalin);InputActionAsset.cs;Packages/com.unity.inputsystem/InputSystem/Runtime/Actions/InputActionAsset.cs;;game, menu
+Paket Unity (tidak disalin);InputActionReference.cs;Packages/com.unity.inputsystem/InputSystem/Runtime/Actions/InputActionReference.cs;;game, menu
+Paket Unity (tidak disalin);DefaultInputActions.inputactions;Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/PlayerInput/DefaultInputActions.inputactions;;game, menu
+Paket Unity (tidak disalin);InputSystemUIInputModule.cs;Packages/com.unity.inputsystem/InputSystem/Runtime/Plugins/UI/InputSystemUIInputModule.cs;;game, menu
+Paket Unity (tidak disalin);d_Volume Icon.asset;Packages/com.unity.render-pipelines.core/Editor/Icons/Processed/d_Volume Icon.asset;;game
+Paket Unity (tidak disalin);Volume.cs;Packages/com.unity.render-pipelines.core/Runtime/Volume/Volume.cs;;game
+Paket Unity (tidak disalin);VolumeProfile.cs;Packages/com.unity.render-pipelines.core/Runtime/Volume/VolumeProfile.cs;;game
+Paket Unity (tidak disalin);AssetVersion.cs;Packages/com.unity.render-pipelines.universal/Editor/AssetVersion.cs;;game
+Paket Unity (tidak disalin);UniversalMetadata.cs;Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/UniversalMetadata.cs;;game
+Paket Unity (tidak disalin);Lit.mat;Packages/com.unity.render-pipelines.universal/Runtime/Materials/Lit.mat;;game
+Paket Unity (tidak disalin);PhysicalMaterial3DsMax.shadergraph;Packages/com.unity.render-pipelines.universal/Runtime/Materials/PhysicalMaterial3DsMax/PhysicalMaterial3DsMax.shadergraph;;game
+Paket Unity (tidak disalin);Bloom.cs;Packages/com.unity.render-pipelines.universal/Runtime/Overrides/Bloom.cs;;game
+Paket Unity (tidak disalin);MotionBlur.cs;Packages/com.unity.render-pipelines.universal/Runtime/Overrides/MotionBlur.cs;;game
+Paket Unity (tidak disalin);Tonemapping.cs;Packages/com.unity.render-pipelines.universal/Runtime/Overrides/Tonemapping.cs;;game
+Paket Unity (tidak disalin);Vignette.cs;Packages/com.unity.render-pipelines.universal/Runtime/Overrides/Vignette.cs;;game
+Paket Unity (tidak disalin);UniversalAdditionalCameraData.cs;Packages/com.unity.render-pipelines.universal/Runtime/UniversalAdditionalCameraData.cs;;game, menu
+Paket Unity (tidak disalin);UniversalAdditionalLightData.cs;Packages/com.unity.render-pipelines.universal/Runtime/UniversalAdditionalLightData.cs;;game, menu
+Paket Unity (tidak disalin);Lit.shader;Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader;;game
+Paket Unity (tidak disalin);ParticlesUnlit.shader;Packages/com.unity.render-pipelines.universal/Shaders/Particles/ParticlesUnlit.shader;;game
+Paket Unity (tidak disalin);SimpleLit.shader;Packages/com.unity.render-pipelines.universal/Shaders/SimpleLit.shader;;game
+Paket Unity (tidak disalin);ShaderGraphImporter.cs;Packages/com.unity.shadergraph/Editor/Importers/ShaderGraphImporter.cs;;game
+Paket Unity (tidak disalin);ShaderGraphIndexedData.cs;Packages/com.unity.shadergraph/Editor/Importers/ShaderGraphIndexedData.cs;;game
+Paket Unity (tidak disalin);ShaderGraphMetadata.cs;Packages/com.unity.shadergraph/Editor/Importers/ShaderGraphMetadata.cs;;game
+Paket Unity (tidak disalin);TMP - Font Asset Icon.psd;Packages/com.unity.ugui/Editor Resources/Gizmos/TMP - Font Asset Icon.psd;;game, menu, Resources.Load (script)
+Paket Unity (tidak disalin);TMP - Text Component Icon.psd;Packages/com.unity.ugui/Editor Resources/Gizmos/TMP - Text Component Icon.psd;;game, menu
+Paket Unity (tidak disalin);TextMeshProUGUI.cs;Packages/com.unity.ugui/Runtime/TMP/TextMeshProUGUI.cs;;game, menu
+Paket Unity (tidak disalin);TMP_FontAsset.cs;Packages/com.unity.ugui/Runtime/TMP/TMP_FontAsset.cs;;game, menu, Resources.Load (script)
+Paket Unity (tidak disalin);EventSystem.cs;Packages/com.unity.ugui/Runtime/UGUI/EventSystem/EventSystem.cs;;game, menu
+Paket Unity (tidak disalin);PhysicsRaycaster.cs;Packages/com.unity.ugui/Runtime/UGUI/EventSystem/Raycasters/PhysicsRaycaster.cs;;game
+Paket Unity (tidak disalin);Button.cs;Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Button.cs;;game, menu
+Paket Unity (tidak disalin);GraphicRaycaster.cs;Packages/com.unity.ugui/Runtime/UGUI/UI/Core/GraphicRaycaster.cs;;game, menu
+Paket Unity (tidak disalin);Image.cs;Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Image.cs;;game, menu
+Paket Unity (tidak disalin);AspectRatioFitter.cs;Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/AspectRatioFitter.cs;;menu
+Paket Unity (tidak disalin);CanvasScaler.cs;Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/CanvasScaler.cs;;game, menu
+Paket Unity (tidak disalin);ContentSizeFitter.cs;Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Layout/ContentSizeFitter.cs;;menu
+Paket Unity (tidak disalin);RawImage.cs;Packages/com.unity.ugui/Runtime/UGUI/UI/Core/RawImage.cs;;game, menu
+Paket Unity (tidak disalin);RectMask2D.cs;Packages/com.unity.ugui/Runtime/UGUI/UI/Core/RectMask2D.cs;;menu
+Paket Unity (tidak disalin);ScrollRect.cs;Packages/com.unity.ugui/Runtime/UGUI/UI/Core/ScrollRect.cs;;menu
+Paket Unity (tidak disalin);Slider.cs;Packages/com.unity.ugui/Runtime/UGUI/UI/Core/Slider.cs;;game, menu
